@@ -1,5 +1,7 @@
 Een verzameling van alle bronnen die ik ben tegengekomen tijdens het project.
 
+Vue Documentation. (2021, 25-5). Evan You. Opgehaald van Vuejs.org https://v3.vuejs.org/
+
 (APA)
 
 SmartGoals. (2021, 4 29). SmartGoals.nl. Opgehaald van SmartGoals.nl: https://smartgoals.nl/
