@@ -1,18 +1,34 @@
 # Inhoudsopgave
-- [Algemene Informatie](#algemene-informatie)
 - [Inleiding](#inleiding)
-- [Verkenningsfase](#verkenningsfase)
-- [ideeën ontwikkeling](#idee-n-ontwikkeling)
-- [Design](#design)
-- [Testen & Iteraties](#testen---iteraties)
-- [Afsluiting](#afsluiting)
-- [Bronnenlijst](#bronnenlijst)
+- [Aanleiding](#aanleiding)
+- [Context](#context)
+- [Design Challenge](#design-challenge)
+- [Stakeholders](#stakeholders)
+- [Personae](#personae)
+- [Concept](#concept)
+- [Job Stories](#job-stories)
+- [Concept](#concept-1)
+- [Vormgeving](#vormgeving)
+- [Techniek](#techniek)
+  * [Meten](#meten)
+  * [Data](#data)
+  * [Interface](#interface)
+- [Reflectie](#reflectie)
+- [Bronnen](#bronnen)
 
-# Algemene Informatie
 # Inleiding
-# Verkenningsfase
-# ideeën ontwikkeling
-# Design
-# Testen & Iteraties
-# Afsluiting
-# Bronnenlijst
+# Aanleiding
+# Context
+# Design Challenge
+# Stakeholders
+# Personae
+# Concept
+# Job Stories
+# Concept
+# Vormgeving
+# Techniek
+## Meten
+## Data
+## Interface
+# Reflectie
+# Bronnen
