@@ -83,6 +83,33 @@ Dit document bevat al het onderzoek, keuzes, feedback en iteraties die te maken 
 ### Speeddates
 ### Filmen
 ### Fly on the wall
+#### Johan Sports (GPS Tracking for Sports Teams)
+Datum: 25-5-2021, tijd 19:00
+
+Website: [https://www.johansports.com/](https://www.johansports.com/)
+
+Johan Sports is een bedrijf dat de focus legt om trainingen inzichtelijk te maken door middel van een high-end GPS sensor te combineren met een hartslag sensor. Deze twee bieden real-time informatie op een scherm die bijvoorbeeld door de medische staff gebruikt kan worden tijdens en na de training.
+
+Johan Sports is actief in 27 landen en heeft een groot aandeel van clubs in Nederland in de tweede divisie en de Hoofdklasse met een paar Eredivisie clubs
+
+Het product bestaat uit de volgende elementen:
+- Een set van 10hz GPS trackers met ingebouwde opslagruimte en BlueTooth technology. (batterijduur van 6-8 uur, real-time positie) 
+- Een Sport BH met ingebouwde Hartslag sensoren en een compartiment bij de ruggengraat waar GPS module geplaatst dient te worden
+- Een koffer met USB-c aansluitingen voor uitlezen en opladen van GPS trackers
+- Een webapp ter ondersteuning van datavisualisatie en teammanagement
+- Een Native app om hartslag monitoring op een tablet te kunnen tonen
+- Een programma om alle GPS trackers in 1 handeling uit te lezen (JSON data)
+
+Door het gebruik van high-end GPS en HR sensoren kan er met hoge precisie worden gemeten hoe het hart van een speler reageert tijdens een oefening en wedstrijd. De GPS sensoren zijn genummerd en via de software gekoppeld aan een speler. Door deze koppeling kan er over de loop van meerdere trainingen en wedstrijden een voortgang worden bijgehouden van de spelers.
+
+Johan Sports biedt een analyse platform aan waar de data naderhand inzichtelijk kan worden gemaakt. De gebruiker stelt zelf zijn trainingsplannen en parameters in om de gewenste data te tentoonstellen. [Analyse Platform](https://www.johansports.nl/performance-analyse-platform/)
+
+Dit webplatform wordt aangevuld met data uit de GPS sensoren. Deze data dient eerst uitgelezen te worden waarna de gebruiker data kan uploaden naar het analyse platform.
+
+Het product is op 25-5-2021 getest op verschillende spelers uit het eerste van SV Batavia '08
+
+
+#### SmartGoals Grading Session
 ## Stepping Stones
 ### Comparison Chart
 ### Inspiration Wall
