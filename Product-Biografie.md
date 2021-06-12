@@ -133,6 +133,14 @@ Enkele gedragingen die mij zijn opgevallen:
 * Na afloop vonden de spelers het gaaf om hun prestaties in te kunnen zien
 * Sommige spelers vroegen zelfs of het mogelijk was om cardiovasculaire training te volgen om prestaties te verbeteren (Intrensieke Motivatie).
 
+#### Training van o8 & o10
+Tijdens een training van mijn doelgroep heb ik van een afstand 2 uur geobserveerd.
+
+De training werd voordat de spelers aanwezig waren uitgezet. Een enkele speler van de leeftijd van 14 helpt mee met het opzetten van de oefeningen.
+
+Naarmate de spelers het veld opkomen beginnen zij uit zichzelf door een beetje te dollen met een bal. Als alle spelers aanwezig zijn roept Kevin (de coach) de spelers bijeen en vertelt ze wat er te verwachten valt (briefing).
+
+De spelers worden verdeeld in 3 groepjes van 4-5 spelers en beginnen aan een warming up. 
 
 ## Stepping Stones
 ### Comparison Chart
