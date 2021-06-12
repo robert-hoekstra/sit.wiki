@@ -110,6 +110,30 @@ Het product is op 25-5-2021 getest op verschillende spelers uit het eerste van S
 
 
 #### SmartGoals Grading Session
+Aansluitend op de presentatie van Johan Sports zijn wij aan de slag gegaan met het SmartGoals systeem.
+Voor het 1e van SV Batavia '90 hebben wij een parcours uitgezet waar wij de spelers zijn gaan meten.
+De spelers van het 1e zijn van de leeftijd 20-25 jaar oud. Beduidend ouder dan mijn huidige doelgroep (8-13)
+Tegelijkertijd hebben de spelers het sportvest van Johan Sports aan en kan de medische staff meekijken hoe hun cardiovasculaire prestaties zijn tijdens de Grading Session.
+
+Wat duidelijk opviel is dat er een groot verschil is tussen de spelers qua kracht en cardio prestaties. Dit is ook terug te koppelen aan hun positie in het daadwerkelijke voetbalspel.
+
+Tijdens de Grading Session hebben wij verschillende onderdelen opgesteld:
+* Een 25m, 50m en 100m sprint
+* Een bazzour (8 doeltjes, speler staat in het midden, krijgt een bal aangespeeld, moet kijken naar welke doeltje hij precies moet schieten)
+* Een dribbeloefening (speler moet met een bal door zoveel mogelijk poortjes dribbelen binnen een bepaalde tijd)
+* Een reactie / behendigheid oefening (speler moet vanaf een centraal punt rennen naar 1 van de 4 oplichtende doeltjes. Elke keer als een doeltje bereikt is moet de speler terug naar het centrale punt alvorens naar het volgende doeltje te gaan)
+
+Enkele gedragingen die mij zijn opgevallen:
+* Spelers motiveren elkaar om tot betere prestaties te komen.
+* Spelers verklappen soms wat de volgende stap is tijdens een oefening (dit is in principe niet de bedoeling)
+* Spelers met een positie die veel moeten bewegen zijn cardiovasculair veel sterker.
+* Door de bouw van de spelers (volwassen en breder) scoren zij lager op de behendigheid tests dan jongere spelers doen
+* Er heerst een hele fijne sfeer binnen de groep onderling. Maar ook naar professionals toe.
+* Er wordt alleen maar aangemoedigd om beter te presteren. Spelers zijn serieus.
+* Na afloop vonden de spelers het gaaf om hun prestaties in te kunnen zien
+* Sommige spelers vroegen zelfs of het mogelijk was om cardiovasculaire training te volgen om prestaties te verbeteren (Intrensieke Motivatie).
+
+
 ## Stepping Stones
 ### Comparison Chart
 ### Inspiration Wall
