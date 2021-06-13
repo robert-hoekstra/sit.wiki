@@ -42,7 +42,13 @@ Leden van de voetbalschool kunnen lid zijn bij andere voetbalverenigingen maar d
 
 Momentele maakt de voetbalschool gebruikt van ongeveer 5 verschillende digitale platformen om problemen te tackelen als: contributiegeld, ledenadministratie, evenementen plannen, PR, toernooien organiseren, rapportages opstellen, trainingen schetsen en delen, statistieken van spelers inzien (op basis van grading sessions).
 
-De spelers krijgen eens in het kwartaal een uitgebreid feedback gesprek waarin zij (wegens COVID 19)
+De spelers krijgen eens in het kwartaal een uitgebreid feedback gesprek waarin zij (wegens COVID 19) op afstand of op locatie te horen krijgen waar zij aan kunnen werken en wat de indruk is van de voetbalschool.
+
+Tijdens trainingen krijgen spelers individueel minder feedback en word er meer feedback gegeven aan de groep als geheel.
+Dit heeft er mee te maken dat de trainer beschikbaar moet blijven voor de hele groep om het tempo erin te houden.
+
+Ik denk dat er een hoop problemen beter opgelost kunnen worden door een speciaal sport CMS op te zetten. Dat concept is alleen te groot om mee af te studeren. Daarom zal ik mij focussen op
+
 # Design Challenge
 # Stakeholders
 # Personae
