@@ -47,10 +47,75 @@ De spelers krijgen eens in het kwartaal een uitgebreid feedback gesprek waarin z
 Tijdens trainingen krijgen spelers individueel minder feedback en word er meer feedback gegeven aan de groep als geheel.
 Dit heeft er mee te maken dat de trainer beschikbaar moet blijven voor de hele groep om het tempo erin te houden.
 
-Ik denk dat er een hoop problemen beter opgelost kunnen worden door een speciaal sport CMS op te zetten. Dat concept is alleen te groot om mee af te studeren. Daarom zal ik mij focussen op
+Ik denk dat er een hoop problemen beter opgelost kunnen worden door een speciaal sport CMS op te zetten. Dat concept is alleen te groot om mee af te studeren. Daarom zal ik mij focussen op het verbeteren van de sportprestaties en daarbij de persoonlijke ontwikkeling van voetbalspelers.
 
 # Design Challenge
+Hoe kan een interactieve digitale toepassing bij een voetbalschool bijdragen aan een betere training en ontwikkeling van een voetbalspeler?
+DEELVRAGEN
+1. Hoe word de groei van een voetbalspeler gewaarborgd?
+a. Op basis van welke onderdelen word een speler getoetst?
+b. Hoe word er feedback gegeven aan de speler?
+c. Wanneer word er feedback gegeven aan de speler?
+d. Hoe blijven spelers gemotiveerd om te presteren?
+e. Hoe wordt er omgegaan met ongemotiveerde spelers?
+f. Wat zijn typerende factoren met betrekking tot
+sportprestaties?
+2. Welke data is relevant voor het ontwerpprobleem?
+a. Word er data gegenereerd door de voetbalschool?
+b. Welke data kan er gegenereerd worden?
+c. Hoe kan een dataset bijdragen de probleemoplossing?
+d. Wat zijn de mogelijkheden omtrent het meten /
+genereren van data (sensoren)?
+3. Wat zijn de mogelijkheden met data in deze context?
+a. Welke data mag er gegenereerd worden voor een
+voetbalspeler?
+b. Welke data moet gegenereerd worden om tot inzicht te
+komen?
+c. Welk deel van de data wordt wel of niet beschikbaar
+gesteld?
+d. Hoe ga je om met data in een multi-user & multi-device omgeving?
+e. Wat zijn de wettelijke regels omtrent persoonsgebonden gegevens (privacy)?
+4. Hoe kan een digitale toepassing worden geïmplementeerd in de huidige bedrijfsvoering?
+a. Welke communicatiemiddelen worden er momenteel gebruikt?
+b. Wat zijn de connectiviteit mogelijkheden op locatie?
+c. Hoe zorg je er voor dat de toepassing niet ten nadele
+komt van de training (afleiding)?
+d. Welke ‘tools’ worden er tegenwoordig gebruikt bij de
+trainingen
+e. Hoe kan de informatie zo goed mogelijk gecommuniceerd
+worden naar de trainer, ouders en spelers?
+5. Waaruit bestaat de doelgroep bij De La Fuente en hoe kan een digitale toepassing daar aansluiten?
+a. Op basis van welke categorieën worden er groepen gemaakt?
+b. Wat is de demografische achtergrond van de doelgroep?
+c. Wat zijn trends onder de doelgroep?
+d. Welke devices worden door de doelgroep gebruikt?
+e. Zijn er etnische gegevens onder de doelgroep die van
+invloed kunnen zijn op het probleem?
+f. Hoe kun je het beste communiceren met de doelgroep?
+
+
 # Stakeholders
+Bij het ontwerpprobleem krijgen wij naar verwachting te maken met de volgende personen & groepen:
+PRIMAIR
+• Voetbalspelers • Trainers
+SECUNDAIR
+• Voetbalorganisatie
+• Ouders / verzorgers van voetbalspelers
+STAKEHOLDERS
+•
+Voetbalschool (De La Fuente Electronic Academy) o Trainers
+o Bestuur
+Het analyseren van de prestaties per individu is een tijdrovende en complexe taak. De prestaties worden gemeten tijdens speciale meetdagen. De trainers en het bestuur hebben er baat bij dat zij hun pupillen kunnen voorzien van een training die aansluit op de
+3
+ 
+leerpunten van de speler. Met in het achterhoofd rekening houdend met de productiviteit.
+• Voetbalspelers
+o Ouders(als voetbalspeler te jong blijkt)
+Momenteel genieten voetbalspelers van een één- of tweedaagse training per week. Hierin worden in kleine groepjes verschillende oefeningen behandeld. Dit zijn algemene oefeningen in combinatie met smart devices. Van de trainer ontvangt een speler eventueel feedback tijdens de training. Vooraf en achteraf (dus buiten de training) word er geen feedback gegeven. Dit is een beperking op de groei en motivatie van de speler.
+Voetbalspelers bij de voetbalschool willen beter worden in de sport. Door op de korte termijn de voetbalspeler inzicht te kunnen bieden in de huidige prestaties van de speler. Hopen wij een positieve bijdrage te kunnen leveren aan de sportprestaties en motivatie van de voetbalspeler.
+Trainingen beginnen met een korte briefing waarin er duidelijk word gemaakt wat de speler de komende minuten kan gaan verwachten.
+Tijdens de trainingen word er directe feedback gegeven zodat de snelheid en flow van een training behouden blijft.
+Aan het einde van de training vind er een debriefing plaats waar de training in z’n algemeenheid word nabesproken en wat er eventueel voor de komende periode op de planning staat.
 # Personae
 # Concept
 # Job Stories
