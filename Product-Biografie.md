@@ -141,6 +141,34 @@ De training werd voordat de spelers aanwezig waren uitgezet. Een enkele speler v
 Naarmate de spelers het veld opkomen beginnen zij uit zichzelf door een beetje te dollen met een bal. Als alle spelers aanwezig zijn roept Kevin (de coach) de spelers bijeen en vertelt ze wat er te verwachten valt (briefing).
 
 De spelers worden verdeeld in 3 groepjes van 4-5 spelers en beginnen aan een warming up. 
+Training bestaat uit:
+* Warming up met een ladder oefening. De spelers letten hierbij op hun positionering van hun voeten en snelheid.
+* Een rondo met verschillende pass oefeningen.
+* Een moeilijke rondo waar spelers veel moeten verplaatsen en terugspelen.
+* Een duel oefening waar spelers door een poortje moeten dribbelen met de bal terwijl een verdediger voor ze staan
+* Een schietoefening waar de speler de bal in een specifiek doel moet schieten (bazzour)
+
+Enkele punten die mij zijn opgevallen bij deze groep:
+* De spelers zijn over het algemeen erg fanatiek en druk. Wat je kunt verwachten van een groep jonge kinderen
+* Een enkele speler had niet echt zijn dag. Bij gemaakte fouten keek hij snel of zijn vader het ook had gezien. Naarmate de jongen steeds vaker de mist in ging werd dit gedrag steeds sterker.
+* Een speler is een ware pestkop en doet er alles aan om grappig gevonden te worden en aandacht te krijgen. Andere spelers negeren hem voornamelijk. Het gedrag doet zich niet voor als de coach in de buurt is.
+* Coach past voornamelijk reinforcing en change behaviour feedback toe.
+* Coach laat de spelers zelf nadenken over hun fouten en hoe ze deze kunnen verbeteren. Zo leren de spelers zelf te denken in oplossingen.
+* Coaching van Kevin is duidelijk effectiever dan stagiaire. 
+* Na een interventie van Kevin zie je direct een positieve verandering in de groep
+* Het duurt even maar halverwege de training gaan de jongens elkaar coachen op aanraden van Kevin. Dit is iets wat niet uit zichzelf ontstaat.
+
+Interessante punten:
+* Kinderen zijn gevoelig voor externe factoren
+* Kinderen hebben meer sturing nodig dan volwassen spelers
+* Kinderen hebben over het algemeen een kleine aandachtsboog
+* Naar mijn idee zijn niet alle kinderen aan het voetballen omdat ze het zelf willen (lage motivatie gedurende de hele training)
+* Kinderen willen elkaar overtreffen. Ze willen allemaal de beste zijn.
+* Kinderen zijn meer met zichzelf bezig i.p.v. de prestaties van de groep
+* Kinderen presteren extra goed als er een autoriteit in de buurt is
+* Kinderen spelen beter wanneer zij positieve feedback krijgen.
+* Kinderen spelen slechter wanneer zij negatieve feedback krijgen.
+
 
 ## Stepping Stones
 ### Comparison Chart
