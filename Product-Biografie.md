@@ -193,6 +193,75 @@ Interessante punten:
 ### Focus Group
 ## Stepping Stones
 ### Concept
+Het concept is nog aan veranderingen onder hevig.
+
+De concepten die ik heb meegenomen naar de feedback frenzy zijn:
+
+#### Virtual Coach
+Elke week hebben de spelers 1 of 2 trainingen.
+Een observator kan aan de hand van een app spelers
+beoordelen op hun prestaties.
+
+Aan de hand van de beoordeling krijgen de spelers 
+op hun app inzicht in waar zij veel, matig of weinig
+verbeteringen kunnen toepassen.
+
+De app biedt op basis van de wekelijkse beoordeling
+tips, tricks en video’s met instructies zodat een speler
+thuis met simpele materialen kan gaan oefenen.
+
+De video’s en informatie worden aangeboden door 
+de trainer van de groep.
+
+Spelers krijgt progressie te zien.
+Doel is uiteindelijk dat de speler steeds minder grote
+verbeterpunten overhoud.
+
+#### Be the Coach
+Spelers tussen de 8 en 13 jaar oud zijn meer 
+bezig met hun eigen prestaties en ontwikkeling dan
+de prestaties van de groep binnen de training.
+
+Bij dit concept draait het erom dat een speler zich meer
+als teamspeler gaat gedragen binnen de groep. Het idee
+erachter is dat uiteindelijk juist de individuele 
+prestaties positief beïnvloed worden en dat er een
+gezamenlijke groei plaats vindt.
+
+Ik wil dit bereiken door spelers coachende eigenschappen bij te leren via een app.
+Aan de hand van video’s, afbeeldingen en simpele teksten wil ik de spelers een bepaalde mindset
+meegeven. 
+
+Uiteindelijk is het ultieme doel dat alle spelers elkaar helpen.
+Hoe ik dit exact vorm zou moeten geven is mij nog onduidelijk. 
+
+
+
+
+#### Football Heroes
+Alle spelers krijgen een eigen account beginnend op 0.
+
+Door het bijwonen van trainingen en spelers te
+helpen kan de speler punten opbouwen. 
+
+Daarnaast worden er elke week verschillende 
+opdrachten gepresenteerd die door de spelers 
+optioneel voltooid kunnen worden naast de trainingen
+voor extra punten.
+
+Spelers krijgen tijdens en aan het einde van het seizoen
+ ‘achievements’ die altijd gekoppeld zijn aan hun account.
+Dit kunnen unieke beloningen zijn die je maar eenmalig kunt krijgen.
+
+Spelers kunnen andere spelers in hun klassement zien.
+Aan het einde van een seizoen (speeljaar)schuiven zij 
+door naar de volgende.
+
+De te verwachtte uitkomst is dat spelers gemotiveerd
+raken om de nummer 1 plek binnen het spel te krijgen.
+Gedurende de carriere bij de voetbalschool bouw je dus een
+waar profiel op met een hoog level en virtuele medailles 
+waar je trots op kunt zijn.
 
 ### Feedback Frenzy
 Tijdens de Feedback Frenzy heb ik aan de hand van de Design Challenge, persona en drie verschillende concepten om feedback gevraagd.
