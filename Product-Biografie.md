@@ -193,6 +193,59 @@ Interessante punten:
 ### Focus Group
 ## Stepping Stones
 ### Concept
+
+### Feedback Frenzy
+Tijdens de Feedback Frenzy heb ik aan de hand van de Design Challenge, persona en drie verschillende concepten om feedback gevraagd.
+Twee verschillende groepen van studenten (groep Joost & groep Valina) hebben elke student voorzien van Feedback. De feedback die ik heb verkregen van iedereen is het volgende:
+
+#### Joost
+* Het lijkt mij interessant als je concept 1 en 2 kan combineren, concept 1 voor rondom de training (indiviueel huiswerk, progressie) en concept 2 voor tijdens de training (groepsbinding, samenwerken)
+* Beken hier nog geen kleur wat betreft de te gebruiken technieken. Ik zou het component framework en database noemen ipv vue en mongo. Je gaat uiteindelijk je keuzes voor techniek vanuit je concept onderbouwen, niet andersom!
+* Het lijkt mij interessant als je concept 1 en 2 kan combineren, concept 1 voor rondom de training (indiviueel huiswerk, progressie) en concept 2 voor tijdens de training (groepsbinding, samenwerken)
+
+#### Valina
+* Waarom moeten ze op d korte termijn (wekelijks?) inzicht krijgen? Wat geeft hun dat extra dan als het 1x per kwartaal is?
+
+#### Taufieq
+Niet aanwezig tijdens Feedback Frenzy
+
+#### Joël
+1. Concept 1 lijkt het meest interessant en concept 3 het meest haalbaar. Concept 2 heeft zoals je zegt nog meer invulling nodig. Bij #1 kan je ook dat echte teamverband creëren waar je het bij #2 over hebt. Spelers kunnen samen oefenen op slechte onderdelen over elkaar steunen waar de één goed in is en de ander slecht.
+2. Elkaar tips & tricks geven via een algemene app maar het wel anoniem houden onder elkaar? Kinderen kunnen savage zijn en snel haten op elkaar als ze het er niet mee eens zijn. Focus op positiviteit belangrijk denk ik.
+3. Nope duidelijk opgeschreven.
+4. Volgens mij wel redelijk compleet, alleen bij het laatste zinnetje houd het verhaal ineens op klopt dat? (Tussen de middag....)
+5. Tegenwoordig heel goed met beide, maar dat komt door de leeftijd inderdaad. Zoals ik hierboven bij 2. heb gezet is dat jongeren dat wat minder goed kunnen. Daarom belangrijk dat er niet voor een groep hun negatieve eigenschappen worden uitgelicht, dat zorgt voor minder druk onder die kinderen. ( aanname wel haha).
+#### Joske
+1. Ik vind concept 1 het sterkst omdat je direct contact hebt met de coach en daardoor specifiek weet wat je moet doen. Daarbij zijn oefeningen die ze thuis kunnen doen ook handig, zo kunnen ze op hun eigen tijd het doen.
+2. De kinderen zelf inbreng geven in waar ze elkaar willen coachen.
+3. Waarvoor worden de smart devices op dit moment gebruikt? Dat staat er niet!
+4. Duidelijk!
+5. Ik heb het idee dat bij de kinderen waar ik oppas er steeds meer negativiteit komt van buiten af en van social media, ik geef ze altijd het advies om er boven te gaan staan, merk dat dit voor kinderen wel heel lastig is en dit ze erg onzeker kan maken.
+#### Serap
+1. * Concept 1 is leuk alleen twijfel ik over de hoeveelheid spelers die een coach moet beoordelen. Maybe kan je dat doen per sessie 3 personen. Zodat de feedback sterker is en de observatie langer per speler. 
+* Concept 2 van elkaar leren is leuk zeker bij voetbal. Ook omdat zij samen een wedstrijd spelen tegen andere is het handig om elkaar meer hier in tactieken te leren etc. 
+* Concept 3 vind ik minder leuk omdat het op 1 persoon is gericht je wilt samen beter worden niet de beste zijn anders heb je niks aan je team. 
+
+1. Eventueel dat de coach dus 3 spelers beoordeeld en de spelers de rest. Zij voetballen namelijk met elkaar en kunnen elkaar ook goed beoordelen. 
+3. Bij je design challenge mis ik alleen het probleem nog. Het doel is wel duidelijk omschreven. 
+4.  Er staat kan niet tegen kritische feedback maar bij concept 1 en 2 word je beoordeeld door iedereen. Ik weet dan niet of de persona dat fijn gaat vinden. 
+5. Opbouwende feedback is anders dan negatieve feedback. Je moet het altijd omslaan in positieve zin. 
+Bijv: ik  vind het vervelend als je boos doet.
+Dit is anders dan: Probeer eens een keer tot 10 te tellen dat helpt bij snel boos worden.
+
+#### Soula
+1. Concept 1: Lijkt me lastig om elke individuele speler te observeren. Concept 2: Heel leerzaam om teamgenoten elkaar te laten helpen. Concept 3: Iets meer gefocust op je eigen achievements maar minder "team" achievements.
+2. Kies elke week een "coach" uit het team. Die moet zijn/haar teamspelers observeren en feedback geven.
+3. Ik heb weinig voetbalkennis dus ik vind het lastig om in te schatten wat voor devices er gebruikt worden of wat voor inzichten je krijgt.
+4. Welke apps of producten ze gebruiken?
+5. Goede balans van feedback geven. Als ze iets fout doen leg uit waarom en hoe ze dit kunnen oplossen, maar geef daarbij ook goede feedback.
+#### Jasmine
+1. Concept 1 is goed, omdat je een coach helpt die je ondersteund. Concept 3 geeft de gebruiker een beloning, dat kan ook positief werken. Bij vraag 2 heb ik concept 2 uitgelegd
+2. Denk het gebruik van video en audio etc zeker kan helpen. Alleen denk ik dat je kans hebt dat het niet wordt gebruikt, omdat je zelf verantwoordelijk bent.
+3. Ik denk dat het is dat de kinderen zelf willen zeggen wat ze van de feedback vinden.
+4. Onderzoeken welke devices ze gebruiken kan helpen om de vorm van het product te bepalen misschien.
+5. Hangt af van op de manier waarop ik negatieve feedback krijg. Als het nit beledigend is vind ik het wel goed.
+
 ### Moodboard
 # Conceptualiseren
 ## Methodes
