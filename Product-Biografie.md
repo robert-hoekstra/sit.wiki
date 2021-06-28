@@ -196,7 +196,17 @@ Interessante punten:
 
 ### Feedback Frenzy
 Tijdens de Feedback Frenzy heb ik aan de hand van de Design Challenge, persona en drie verschillende concepten om feedback gevraagd.
-Twee verschillende groepen van studenten (groep Joost & groep Valina) hebben elke student voorzien van Feedback. De feedback die ik heb verkregen van iedereen is het volgende:
+Twee verschillende groepen van studenten (groep Joost & groep Valina) hebben elke student voorzien van Feedback.
+Om een beetje richting te geven voor de feedback waar ik naar op zoek ben had ik 5 vragen opgesteld voor de andere deelnemers.
+
+Ik wil graag feedback op:
+* Mijn concepten
+* Hoe ik concept #2 beter vorm kan geven (ideëen zijn welkom)
+* Mijn probleemstelling. Zijn er onduidelijkheden?
+* Mijn persona, missen er volgens jou cruciale gegevens?
+* Hoe ga jij (of jonge familieleden/ kennissen) om met positieve en negatieve feedback?
+
+De feedback die ik heb verkregen van iedereen is het volgende:
 
 #### Joost
 * Het lijkt mij interessant als je concept 1 en 2 kan combineren, concept 1 voor rondom de training (indiviueel huiswerk, progressie) en concept 2 voor tijdens de training (groepsbinding, samenwerken)
