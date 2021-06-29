@@ -71,10 +71,15 @@ Dit document bevat al het onderzoek, keuzes, feedback en iteraties die te maken 
 
 
 # Planning
+Om het project richting te geven is een globale planning opgemaakt. Deze bestaat uit deadlines en deliverables vanuit de HvA, De La Fuente Electronic Academy en mijzelf als ontwerper.
+
 ## Grote richtlijnen
 ## Deliverables
+
 ## Feedbackmomenten
+
 ## Trainingen
+
 # Verkennen
 ## Methodes
 ### Desk Research
@@ -174,6 +179,7 @@ Interessante punten:
 ## Stepping Stones
 ### Comparison Chart
 ### Inspiration Wall
+
 # Definiëren
 ## Methodes
 ### Trend Analysis
@@ -184,6 +190,7 @@ Interessante punten:
 ### Gebruikersmodel
 ### Persona
 ### Customer Journey
+
 # Idee generatie
 ## Methodes
 ### Morphological Chart
@@ -326,6 +333,7 @@ Dit is anders dan: Probeer eens een keer tot 10 te tellen dat helpt bij snel boo
 5. Hangt af van op de manier waarop ik negatieve feedback krijg. Als het nit beledigend is vind ik het wel goed.
 
 ### Moodboard
+
 # Conceptualiseren
 ## Methodes
 ### Sketching
@@ -336,6 +344,7 @@ Dit is anders dan: Probeer eens een keer tot 10 te tellen dat helpt bij snel boo
 ## Stepping Stones
 ### Prototype
 ### Design Specification
+
 # Valideren & Falsificeren
 ## Methodes
 ### Proof of Concept
