@@ -370,6 +370,10 @@ Dit is anders dan: Probeer eens een keer tot 10 te tellen dat helpt bij snel boo
 ### Expo / Productvideo
 ### Pitch / Design Rationale
 # Design Decisions
+* Verkleinen van leeftijdscategorie van 5-18 jaar nee 8 tot 13 jaar.
+* Design Challenge verkleinen om meer tot een feature te komen dat haalbaar is voor de 20 weken die voor het project staan. Focus ligt nu op het motiveren en positief beïnvloeden van persoonlijke ontwikkeling binnen de groep.
+* Extra deelvraag over hoe informatie gecommuniceerd gaat worden naar doelgroep
+* Concept meer richting gedragingen individueel en in de groep.
 ## Verkennen
 ## Definieren
 ## Idee generatie
