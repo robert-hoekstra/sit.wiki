@@ -117,6 +117,12 @@ Trainingen beginnen met een korte briefing waarin er duidelijk word gemaakt wat 
 Tijdens de trainingen word er directe feedback gegeven zodat de snelheid en flow van een training behouden blijft.
 Aan het einde van de training vind er een debriefing plaats waar de training in z’n algemeenheid word nabesproken en wat er eventueel voor de komende periode op de planning staat.
 # Personae
+## Kevin Oldenstam | Hoofdtrainer
+![Kevin](https://user-images.githubusercontent.com/45421908/123831188-5be89d80-d904-11eb-9739-1a500f3b5631.png)
+
+## Roan Alberts | Voetballer
+![Roan](https://user-images.githubusercontent.com/45421908/123831202-5ee38e00-d904-11eb-92f6-835fb1959cf2.png)
+
 # Concept
 # Job Stories
 # Concept
