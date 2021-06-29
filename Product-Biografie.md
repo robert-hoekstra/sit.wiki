@@ -193,7 +193,7 @@ Interessante punten:
 ### Focus Group
 ## Stepping Stones
 ### Concept
-Het concept is nog aan veranderingen onder hevig.
+Het concept is nog aan veranderingen onderhevig.
 
 De concepten die ik heb meegenomen naar de feedback frenzy zijn:
 
@@ -235,9 +235,6 @@ meegeven.
 Uiteindelijk is het ultieme doel dat alle spelers elkaar helpen.
 Hoe ik dit exact vorm zou moeten geven is mij nog onduidelijk. 
 
-
-
-
 #### Football Heroes
 Alle spelers krijgen een eigen account beginnend op 0.
 
@@ -257,11 +254,14 @@ Spelers kunnen andere spelers in hun klassement zien.
 Aan het einde van een seizoen (speeljaar)schuiven zij 
 door naar de volgende.
 
-De te verwachtte uitkomst is dat spelers gemotiveerd
+De te verwachte uitkomst is dat spelers gemotiveerd
 raken om de nummer 1 plek binnen het spel te krijgen.
-Gedurende de carriere bij de voetbalschool bouw je dus een
+Gedurende de carrière bij de voetbalschool bouw je dus een
 waar profiel op met een hoog level en virtuele medailles 
 waar je trots op kunt zijn.
+
+![PosterFeedbackFrenzy](https://user-images.githubusercontent.com/45421908/123791572-e8349980-d8df-11eb-8edf-488469a5640d.png)
+
 
 ### Feedback Frenzy
 Tijdens de Feedback Frenzy heb ik aan de hand van de Design Challenge, persona en drie verschillende concepten om feedback gevraagd.
