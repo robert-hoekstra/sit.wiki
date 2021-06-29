@@ -79,14 +79,19 @@ Om het project richting te geven is een globale planning opgemaakt. Deze bestaat
 ## Feedbackmomenten
 
 ## Trainingen
+Bij de voetbalschool worden wekelijke trainingen gegeven. Voetballers en Keepers kunnen 1 of 2 keer in de week trainen afhankelijk van hun lidmaatschap. Bij de voetbalschool wordt er gewerkt aan de individuele en groepsontwikkeling van de spelers. Trainingen bestaan voornamelijk uit oefeningen in partijvorm of in groepsvorm.
+
+Daarnaast vinden er van tijd tot tijd meetmomenten plaats waarbij een speler op zijn individuele prestaties geanalyseerd kan worden.
 
 # Verkennen
 ## Methodes
 ### Desk Research
-#### 
 ### Interview
+
 ### Expert Interview
+
 ### Speeddates
+
 ### Filmen
 ### Fly on the wall
 #### Johan Sports (GPS Tracking for Sports Teams)
@@ -364,6 +369,13 @@ Dit is anders dan: Probeer eens een keer tot 10 te tellen dat helpt bij snel boo
 ### USP
 ### Expo / Productvideo
 ### Pitch / Design Rationale
+# Design Decisions
+## Verkennen
+## Definieren
+## Idee generatie
+## Conceptualiseren
+## Valideren Falsificeren
+
 # Bronnen
 
 
