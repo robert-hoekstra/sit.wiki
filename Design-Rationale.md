@@ -124,6 +124,15 @@ Aan het einde van de training vind er een debriefing plaats waar de training in 
 ![Roan](https://user-images.githubusercontent.com/45421908/123831202-5ee38e00-d904-11eb-92f6-835fb1959cf2.png)
 
 # Concept
+Het concept moet een oplossing bieden voor de gestelde Design Challenge.
+Een aantal punten staan al vast en deze zijn opgenomen in het programma van eisen. Dit is een lijst van eisen die nodig zijn ter ondersteuning van het concept.
+
+## Programma van Eisen (PvE)
+* SIT moet toegankelijk zijn voor al zijn gebruikers
+* SIT moet werken op verschillende devices
+* SIT moet offline functionaliteit bieden
+* SIT moet de motivatie van spelers positief kunnen beïnvloeden
+* SIT moet een ondersteuning bieden ten behoeve van de persoonlijke ontwikkeling.
 # Job Stories
 # Concept
 # Vormgeving
