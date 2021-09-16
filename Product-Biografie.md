@@ -84,6 +84,41 @@ Bij de voetbalschool worden wekelijke trainingen gegeven. Voetballers en Keepers
 Daarnaast vinden er van tijd tot tijd meetmomenten plaats waarbij een speler op zijn individuele prestaties geanalyseerd kan worden.
 
 # Verkennen
+## Deelvragen
+### Deelvragen
+1. Hoe word de groei van een voetbalspeler gewaarborgd?
+   1. Op basis van welke onderdelen word een speler getoetst? 
+   2. Hoe word er feedback gegeven aan de speler?
+   3. Wanneer word er feedback gegeven aan de speler?
+   4. Hoe blijven spelers gemotiveerd om te presteren?
+   5. Hoe wordt er omgegaan met ongemotiveerde spelers?
+   6. Wat zijn typerende factoren met betrekking tot sportprestaties?
+2. Welke data is relevant voor het ontwerpprobleem?
+   1. Word er data gegenereerd door de voetbalschool?
+   2. Welke data kan er gegenereerd worden?
+   3. Hoe kan een dataset bijdragen de probleemoplossing?
+   4. Wat zijn de mogelijkheden omtrent het meten / genereren van data (sensoren)?
+3. Wat zijn de mogelijkheden met data in deze context?
+   1. Welke data mag er gegenereerd worden voor een voetbalspeler?
+   2. Welke data moet gegenereerd worden om tot inzicht te komen?
+   3. Welk deel van de data wordt wel of niet beschikbaar gesteld?
+   4. Hoe ga je om met data in een multi-user & multi-device omgeving?
+   5. Wat zijn de wettelijke regels omtrent persoonsgebonden gegevens (privacy)?
+4. Hoe kan een digitale toepassing worden geïmplementeerd in de huidige bedrijfsvoering?
+   1. Welke communicatiemiddelen worden er momenteel gebruikt?
+   2. Wat zijn de connectiviteit mogelijkheden op locatie?
+   3. Hoe zorg je er voor dat de toepassing niet ten nadele komt van de training (afleiding)?
+   4. Welke ‘tools’ worden er tegenwoordig gebruikt bij de trainingen
+   5. Hoe kan de informatie zo goed mogelijk gecommuniceerd worden naar de trainer, ouders en spelers?
+5. Waaruit bestaat de doelgroep bij De La Fuente en hoe kan een digitale toepassing daar aansluiten?
+   1. Op basis van welke categorieën worden er groepen gemaakt?
+   2. Wat is de demografische achtergrond van de doelgroep?
+   3. Wat zijn trends onder de doelgroep?
+   4. Welke devices worden door de doelgroep gebruikt?
+   5. Zijn er etnische gegevens onder de doelgroep die van invloed kunnen zijn op het probleem?
+   6. Hoe kun je het beste communiceren met de doelgroep?
+
+
 ## Methodes
 ### Desk Research
 ### Interview
