@@ -481,6 +481,13 @@ Oplevering van een goed functionerend prototype
 * Design Challenge verkleinen om meer tot een feature te komen dat haalbaar is voor de 20 weken die voor het project staan. Focus ligt nu op het motiveren en positief beïnvloeden van persoonlijke ontwikkeling binnen de groep.
 * Extra deelvraag over hoe informatie gecommuniceerd gaat worden naar doelgroep
 * Concept meer richting gedragingen individueel en in de groep.
+* Nieuwe Feature: Opdrachten/ oefeningen kunnen doen met andere spelers.
+* Nieuwe feature: Virtuele medailles die je op individueel en groepsniveau per seizoen kunt behalen. Worden toegekend op basis van mijlpalen
+* Feature aanpassing: Data uitlezen uit smartdevices en automatisch toekennen aan respectievelijke onderwerpen
+* Nieuwe feature: overzicht voor speler en ouder om prestaties in te kunnen zien
+* Nieuwe feature: uitnodigen van andere spelers en mogelijkheid om hun profiel in te zien (level is onzichtbaar voor anderen)
+* Nieuwe feature: ontwikkelen van module dat kinderen aanspoort elkaar te coachen. Denk aan teamoefeningen waar je moet vertrouwen op de aanwijzingen van je teamgenoot anders is de opdracht onhaalbaar.
+
 ## Verkennen
 ## Definieren
 ## Idee generatie
