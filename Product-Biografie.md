@@ -2,71 +2,104 @@
 Dit document bevat al het onderzoek, keuzes, feedback en iteraties die te maken hebben met SIT.
 
 # Inhoudsopgave
+- [Inhoud](#inhoud)
+- [Inhoudsopgave](#inhoudsopgave)
 - [Planning](#planning)
-  * [Grote richtlijnen](#grote-richtlijnen)
-  * [Deliverables](#deliverables)
-  * [Feedbackmomenten](#feedbackmomenten)
-  * [Trainingen](#trainingen)
+  - [Grote richtlijnen](#grote-richtlijnen)
+  - [Deliverables](#deliverables)
+  - [Feedbackmomenten](#feedbackmomenten)
+  - [Trainingen](#trainingen)
 - [Verkennen](#verkennen)
-  * [Methodes](#methodes)
-    + [Desk Research](#desk-research)
-    + [Interview](#interview)
-    + [Expert Interview](#expert-interview)
-    + [Speeddates](#speeddates)
-    + [Filmen](#filmen)
-    + [Fly on the wall](#fly-on-the-wall)
-  * [Stepping Stones](#stepping-stones)
-    + [Comparison Chart](#comparison-chart)
-    + [Inspiration Wall](#inspiration-wall)
-- [Definiëren](#defini-ren)
-  * [Methodes](#methodes-1)
-    + [Trend Analysis](#trend-analysis)
-    + [Design Pattern Search](#design-pattern-search)
-  * [Stepping Stones](#stepping-stones-1)
-    + [Empathy Map](#empathy-map)
-    + [Requirements List](#requirements-list)
-    + [Gebruikersmodel](#gebruikersmodel)
-    + [Persona](#persona)
-    + [Customer Journey](#customer-journey)
+  - [Methodes](#methodes)
+    - [Desk Research](#desk-research)
+    - [Interview](#interview)
+    - [Expert Interview](#expert-interview)
+    - [Speeddates](#speeddates)
+    - [Filmen](#filmen)
+    - [Fly on the wall](#fly-on-the-wall)
+      - [Johan Sports (GPS Tracking for Sports Teams)](#johan-sports-gps-tracking-for-sports-teams)
+      - [SmartGoals Grading Session](#smartgoals-grading-session)
+      - [Training van o8 & o10](#training-van-o8--o10)
+  - [Stepping Stones](#stepping-stones)
+    - [Comparison Chart](#comparison-chart)
+      - [BESTAANDE TOEGEPASTE OPLOSSINGEN](#bestaande-toegepaste-oplossingen)
+        - [SMARTGOALS](#smartgoals)
+        - [SOCCERPLAY](#soccerplay)
+        - [Mindsettraining tijdens voetbaltrainingen](#mindsettraining-tijdens-voetbaltrainingen)
+      - [MOGELIJKE IMPACT PRODUCT](#mogelijke-impact-product)
+    - [Inspiration Wall](#inspiration-wall)
+- [Definiëren](#definiëren)
+  - [Methodes](#methodes-1)
+    - [Trend Analysis](#trend-analysis)
+    - [Design Pattern Search](#design-pattern-search)
+  - [Stepping Stones](#stepping-stones-1)
+    - [Empathy Map](#empathy-map)
+    - [Requirements List](#requirements-list)
+      - [Eisen vanuit management](#eisen-vanuit-management)
+      - [Eisen vanuit de ouders](#eisen-vanuit-de-ouders)
+      - [Eisen vanuit het kind / de speler](#eisen-vanuit-het-kind--de-speler)
+    - [Gebruikersmodel](#gebruikersmodel)
+    - [Personae](#personae)
+      - [Kevin Oldenstam | Hoofdtrainer](#kevin-oldenstam--hoofdtrainer)
+      - [Roan Alberts | Voetballer](#roan-alberts--voetballer)
+    - [Customer Journey](#customer-journey)
 - [Idee generatie](#idee-generatie)
-  * [Methodes](#methodes-2)
-    + [Morphological Chart](#morphological-chart)
-    + [Ideation](#ideation)
-    + [Thinking Aloud](#thinking-aloud)
-    + [USP](#usp)
-    + [Focus Group](#focus-group)
-  * [Stepping Stones](#stepping-stones-2)
-    + [Concept](#concept)
-    + [Moodboard](#moodboard)
+  - [Methodes](#methodes-2)
+    - [Morphological Chart](#morphological-chart)
+    - [Ideation](#ideation)
+    - [Thinking Aloud](#thinking-aloud)
+    - [USP](#usp)
+    - [Focus Group](#focus-group)
+  - [Stepping Stones](#stepping-stones-2)
+    - [Concept](#concept)
+      - [Virtual Coach](#virtual-coach)
+      - [Be the Coach](#be-the-coach)
+      - [Football Heroes](#football-heroes)
+    - [Feedback Frenzy](#feedback-frenzy)
+      - [Joost](#joost)
+      - [Valina](#valina)
+      - [Taufieq](#taufieq)
+      - [Joël](#joël)
+      - [Joske](#joske)
+      - [Serap](#serap)
+      - [Soula](#soula)
+      - [Jasmine](#jasmine)
+    - [Moodboard](#moodboard)
 - [Conceptualiseren](#conceptualiseren)
-  * [Methodes](#methodes-3)
-    + [Sketching](#sketching)
-    + [Scamper](#scamper)
-    + [Prototyping](#prototyping)
-    + [Peer Review](#peer-review)
-    + [Participant Observation](#participant-observation)
-  * [Stepping Stones](#stepping-stones-3)
-    + [Prototype](#prototype)
-    + [Design Specification](#design-specification)
-- [Valideren & Falsificeren](#valideren---falsificeren)
-  * [Methodes](#methodes-4)
-    + [Proof of Concept](#proof-of-concept)
-    + [Storytelling](#storytelling)
-    + [Field Trial](#field-trial)
-    + [Usability Testing](#usability-testing)
-    + [Peer Review](#peer-review-1)
-    + [Fly on the wall](#fly-on-the-wall-1)
-    + [Participant Observation](#participant-observation-1)
-    + [Expert Interview](#expert-interview-1)
-  * [Stepping Stones](#stepping-stones-4)
-    + [Testresultaten](#testresultaten)
-    + [Business Model Canvas](#business-model-canvas)
-    + [Comparison List](#comparison-list)
-  * [Showroom](#showroom)
-    + [Peer Review](#peer-review-2)
-    + [USP](#usp-1)
-    + [Expo / Productvideo](#expo---productvideo)
-    + [Pitch / Design Rationale](#pitch---design-rationale)
+  - [Methodes](#methodes-3)
+    - [Sketching](#sketching)
+    - [Scamper](#scamper)
+    - [Prototyping](#prototyping)
+    - [Peer Review](#peer-review)
+    - [Participant Observation](#participant-observation)
+  - [Stepping Stones](#stepping-stones-3)
+    - [Prototype](#prototype)
+    - [Design Specification](#design-specification)
+- [Valideren & Falsificeren](#valideren--falsificeren)
+  - [Methodes](#methodes-4)
+    - [Proof of Concept](#proof-of-concept)
+    - [Storytelling](#storytelling)
+    - [Field Trial](#field-trial)
+    - [Usability Testing](#usability-testing)
+    - [Peer Review](#peer-review-1)
+    - [Fly on the wall](#fly-on-the-wall-1)
+    - [Participant Observation](#participant-observation-1)
+    - [Expert Interview](#expert-interview-1)
+  - [Stepping Stones](#stepping-stones-4)
+    - [Testresultaten](#testresultaten)
+    - [Business Model Canvas](#business-model-canvas)
+    - [Comparison List](#comparison-list)
+  - [Showroom](#showroom)
+    - [Peer Review](#peer-review-2)
+    - [USP](#usp-1)
+    - [Expo / Productvideo](#expo--productvideo)
+    - [Pitch / Design Rationale](#pitch--design-rationale)
+- [Design Decisions](#design-decisions)
+  - [Verkennen](#verkennen-1)
+  - [Definieren](#definieren)
+  - [Idee generatie](#idee-generatie-1)
+  - [Conceptualiseren](#conceptualiseren-1)
+  - [Valideren Falsificeren](#valideren-falsificeren)
 - [Bronnen](#bronnen)
 
 
@@ -84,41 +117,6 @@ Bij de voetbalschool worden wekelijke trainingen gegeven. Voetballers en Keepers
 Daarnaast vinden er van tijd tot tijd meetmomenten plaats waarbij een speler op zijn individuele prestaties geanalyseerd kan worden.
 
 # Verkennen
-## Deelvragen
-### Deelvragen
-1. Hoe word de groei van een voetbalspeler gewaarborgd?
-   1. Op basis van welke onderdelen word een speler getoetst? 
-   2. Hoe word er feedback gegeven aan de speler?
-   3. Wanneer word er feedback gegeven aan de speler?
-   4. Hoe blijven spelers gemotiveerd om te presteren?
-   5. Hoe wordt er omgegaan met ongemotiveerde spelers?
-   6. Wat zijn typerende factoren met betrekking tot sportprestaties?
-2. Welke data is relevant voor het ontwerpprobleem?
-   1. Word er data gegenereerd door de voetbalschool?
-   2. Welke data kan er gegenereerd worden?
-   3. Hoe kan een dataset bijdragen de probleemoplossing?
-   4. Wat zijn de mogelijkheden omtrent het meten / genereren van data (sensoren)?
-3. Wat zijn de mogelijkheden met data in deze context?
-   1. Welke data mag er gegenereerd worden voor een voetbalspeler?
-   2. Welke data moet gegenereerd worden om tot inzicht te komen?
-   3. Welk deel van de data wordt wel of niet beschikbaar gesteld?
-   4. Hoe ga je om met data in een multi-user & multi-device omgeving?
-   5. Wat zijn de wettelijke regels omtrent persoonsgebonden gegevens (privacy)?
-4. Hoe kan een digitale toepassing worden geïmplementeerd in de huidige bedrijfsvoering?
-   1. Welke communicatiemiddelen worden er momenteel gebruikt?
-   2. Wat zijn de connectiviteit mogelijkheden op locatie?
-   3. Hoe zorg je er voor dat de toepassing niet ten nadele komt van de training (afleiding)?
-   4. Welke ‘tools’ worden er tegenwoordig gebruikt bij de trainingen
-   5. Hoe kan de informatie zo goed mogelijk gecommuniceerd worden naar de trainer, ouders en spelers?
-5. Waaruit bestaat de doelgroep bij De La Fuente en hoe kan een digitale toepassing daar aansluiten?
-   1. Op basis van welke categorieën worden er groepen gemaakt?
-   2. Wat is de demografische achtergrond van de doelgroep?
-   3. Wat zijn trends onder de doelgroep?
-   4. Welke devices worden door de doelgroep gebruikt?
-   5. Zijn er etnische gegevens onder de doelgroep die van invloed kunnen zijn op het probleem?
-   6. Hoe kun je het beste communiceren met de doelgroep?
-
-
 ## Methodes
 ### Desk Research
 ### Interview
@@ -218,6 +216,39 @@ Interessante punten:
 
 ## Stepping Stones
 ### Comparison Chart
+
+#### BESTAANDE TOEGEPASTE OPLOSSINGEN
+##### SMARTGOALS
+SmartGoals is een toepassing van smart devices. 
+De devices zijn uitgerust met led-lampen, infrarood sensor en een drukplaat.
+
+De lichten kunnen verschillende kleuren aannemen of uitgeschakeld worden.
+De drukplaat en de infrarood sensoren worden gebruikt om te kunnen meten of er contact word gemaakt met een voorwerp of speler. 
+Door de trainer verschillende oefeningen aan te bieden met SmartGoals kunnen trainingen worden verrijkt met oefeningen gefocust op positie en reactiesnelheid. Daarnaast is het mogelijk om met SmartGoals een parcour uit te zetten van verschillende oefeningen. Het doel van dit parcour is om een nul-meting of tweede meting te kunnen doen van een voetbalspeler. Deze data word vervolgens achter de schermen opgeslagen in een database onbereikbaar voor de voetbalschool en de voetbalspeler. De data wordt in de vorm van een ‘fifa-kaartje’ en een grafiek getoond om inzicht te bieden in de scores die een speler heeft behaald tijdens een parcour. (SmartGoals, 2021)
+ 
+##### SOCCERPLAY
+SoccerPlay is een toepassing dat dient als een brug tussen een content management systeem voor sportclubs (voornamelijk voetbal) en de spelers. 
+In de tool is het mogelijk om trainingen digitaal uit te zetten en te delen met trainers. Het is daarbij mogelijk om elkaar van feedback te voorzien en zo tot betere trainingsplannen te komen.
+Daarnaast zit er in SoccerPlay een rapportage feature verwerkt waardoor het mogelijk is om per spelers op basis van handmatig ingevulde gegevens een rapport uit te draaien en deze te gebruiken bij een feedbackmoment. 
+(Soccer-Play, 2021)
+
+##### Mindsettraining tijdens voetbaltrainingen
+In het onderzoek van Nieuwenhuis is er gekeken naar hoe mindset en motivatie positief beinvloed kan worden bij kinderen tijdens de voetbaltraining. De doelgroep van Nieuwenhuis waren spelers van 10 tot 13 jaar oud.
+Nieuwenhuis heeft een korte cursus mindset training gegeven aan de trainers op de vereniging. 
+Om resultaten te meten heeft hij gebruikt gemaakt van vragenlijsten, zo zogehete RAI vragenlijst en de BREQ-II. Deze heeft hij gebruikt om een nul-meting te verwezenlijken en deze te vergelijken met resultaten na een periode van tijd door de vragenlijsten opnieuw te laten invullen.
+Nieuwenhuis heeft aangetoond dat de positieve ontwikkeling bij de kinderen begint bij de intrinsieke motivatie. Deze motivatie bleek aangewakkerd te worden bij kinderen die getraind werden door trainers die mindset training hebben gehad.
+Tijdens de trainingen wisten deze trainers de groeimindset van kinderen aan te spreken door zogeheten procesfeedback te geven. Hierin werd de inspanning en uitvoering van een speler direct positief behandeld tijdens een training, bijvoorbeeld; “Goedzo Malik, heel mooi hoe je de bal afspeelde op jouw teamgenoot zodat hij kon scoren”.
+Wat je zag aan het einde van het experiment dat kinderen gemotiveerder naar de training kwamen dan kinderen die geen les hebben gehad van een mindset trainer. 
+Sterker nog, nadat het experiment afgelopen was bleek dat kinderen uit zichzelf met nieuwe creatieve en sportieve invullingen kwamen. Zij zijn uit zichzelf gaan kijken naar hun zelfontwikkeling en hebben dat op hun eigen manier toegepast door bijvoorbeeld meer met hun mindere been te gaan trainen.
+(Nieuwenhuis, 2-17) 
+
+#### MOGELIJKE IMPACT PRODUCT
+Het product heeft als doeleinde om een positieve bijdrage te leveren aan de ontwikkeling van een voetbalspeler. Dat is nu nog een abstract concept omdat er eerst uitgezocht moet worden op welke onderdelen er iets gedaan kan worden om die bijdrage te kunnen leveren.
+Wel staat voor mijzelf vast dat er iets met het concept van data gedaan moet worden. Door het inzichtelijk maken van data hoop ik een positieve ontwikkeling bij een voetballer te kunnen ondersteunen / aanwakkeren.
+Ik begrijp goed dat er goed nagedacht moet worden over hoe de data vertaald dient te worden om misverstanden te voorkomen. Tevens is het van belang dat de oplossing een veilige manier van data opslag weet te waarborgen gezien er gewerkt zal worden met persoonlijke gegevens.
+Daarnaast loopt de leeftijdscategorie uiteen tussen 8 en 13 jaar oude voetbalspelers. Ook daar moet goed nagedacht worden over hoe de oplossing moet gaan werken. Informatievoorzieningen voor een 13 jarige zijn waarschijnlijk veel te hoog gegrepen voor een 8 jarige. Andersom geldt uiteraard het tegenovergestelde. 
+Het is van essentieel belang om te begrijpen hoe de ontwikkeling van een persoon verloopt en hoe dit product daar een positief onderdeel aan kan zijn. Door logisch te redeneren zou je daarom ook kunnen zeggen dat het product van negatieve invloed kan zijn op een persoon. Dit scenario wil je ten alle tijde voorkomen.
+
 ### Inspiration Wall
 
 # Definiëren
@@ -227,9 +258,45 @@ Interessante punten:
 ## Stepping Stones
 ### Empathy Map
 ### Requirements List
+* SIT moet toegankelijk zijn voor al zijn gebruikers
+* SIT moet werken op verschillende devices
+* SIT moet offline functionaliteit bieden
+* SIT moet de motivatie van spelers positief kunnen beïnvloeden
+* SIT moet een ondersteuning bieden ten behoeve van de persoonlijke ontwikkeling.
+* SIT moet voor alle leden inzetbaar zijn (binnen het project voor 8-13 jaar)
+* SIT moeten een toevoeging zijn binnen de voetbalschool
+* SIT moet er voor zorgen dat deelnemers op sociaal vlak groeien.
+* SIT moet binnen de huisstijl van de opdrachtgever worden ontwikkeld
+
+#### Eisen vanuit management
+* Spelermanagement moet mogelijk zijn (positie, groep, bio)
+* Het moet mogelijk zijn om trainingen toe te kunnen voegen aan een verzameling trainingen.
+* Prestaties van spelers en groepen moeten inzichtelijk zijn.
+* Een trainer moet aanbevelingen kunnen geven aan een speler op basis van zijn analyse tijdens de training
+
+#### Eisen vanuit de ouders
+* SIT moet inzicht bieden in de prestaties van het kind
+* SIT moet overzichtelijke informatie aanbieden die relevant is voor de ouder
+
+#### Eisen vanuit het kind / de speler
+* Het product moet toegankelijk / gebruiksvriendelijk zijn
+* SIT moet een ondersteuning zijn voor oefeningen
+* SIT moet inzicht bieden in de prestaties tijdens trainingen & wedstrijden
+* SIT moet ook in de vrije tijd gebruikt kunnen worden
+* Prestaties moeten kunnen worden gezien door de gebruiker
+
 ### Gebruikersmodel
-### Persona
+
+### Personae
+#### Kevin Oldenstam | Hoofdtrainer
+![Kevin](https://user-images.githubusercontent.com/45421908/123831188-5be89d80-d904-11eb-9739-1a500f3b5631.png)
+
+#### Roan Alberts | Voetballer
+![Roan](https://user-images.githubusercontent.com/45421908/123831202-5ee38e00-d904-11eb-92f6-835fb1959cf2.png)
+
+
 ### Customer Journey
+
 
 # Idee generatie
 ## Methodes
@@ -377,12 +444,17 @@ Dit is anders dan: Probeer eens een keer tot 10 te tellen dat helpt bij snel boo
 # Conceptualiseren
 ## Methodes
 ### Sketching
+Schermen vanuit Sketch
 ### Scamper
 ### Prototyping
+Schermen vanuit Sketch
 ### Peer Review
+Reviews Joost, groepje en opdrachtgever
 ### Participant Observation
+Filmen van gebruik interactief prototype
 ## Stepping Stones
 ### Prototype
+Oplevering van een goed functionerend prototype
 ### Design Specification
 
 # Valideren & Falsificeren
